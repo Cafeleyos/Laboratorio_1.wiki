@@ -47,12 +47,12 @@ Como primera entrega se crearon 6 subclases de Actor descritas a continuación
 * Wall 
 
 
-A todas ellas se les asocio una imagen propuesta por el profesor y para la clase de block se agrego una rotación constante por medio del método "turn" y "act" heredado por la clase Actor. Así mismo se creo una subclase de World llamada RobotWorld donde se agregaron las instancias de las sub clases mencionadas anteriormente utilizando el método `addObject​(Actor object, int x, int y)` heredado y también una imagen de fondo. Los resultados se evidencian en la siguiente imagen.
+A todas ellas se les asocio una imagen propuesta por el profesor y para la clase de block se agrego una rotación constante por medio del método "turn" y "act" heredado por la clase Actor. Así mismo se creo una subclase de World llamada RobotWorld donde se agregaron las instancias de las sub clases mencionadas anteriormente utilizando el método `addObject​(Actor object, int x, int y)` heredado y también una imagen de fondo. Los resultados se evidencian en las siguientes imágenes.
 
 
 ![image](https://user-images.githubusercontent.com/72894018/106824157-2e970c80-6650-11eb-9b78-60ebb604e841.png)
 
-
+![image](https://user-images.githubusercontent.com/72894018/106824415-c72d8c80-6650-11eb-802a-e536f0131c49.png)
 
  
 
