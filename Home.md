@@ -1,8 +1,8 @@
-### Primera entrega del laboratorio
+## Primera entrega del laboratorio
 
 ***
 
-## Preguntas Propuestas: 
+### Preguntas Propuestas: 
 
 **1. Definiciones:**
 * Tipos más específicos de una clase.
@@ -35,5 +35,23 @@
 1. **Construcción**: en este se genera el programa teniendo en cuenta el diseño planteado.
 
 1. **Pruebas**: finalmente, esta fase tiene como objetivo inspeccionar el programa realizado para mejorar y corregir con ánimos de cumplir con los requerimientos propuestos de manera eficiente y eficaz. 
+
+***
+
+Como primera entrega se crearon 6 subclases de Actor descritas a continuación
+* Block 
+* Home 
+* Pizza
+* Robot 
+* ScorePanel
+* Wall 
+
+
+A todas ellas se les asocio una imagen propuesta por el profesor y para la clase de block se agrego una rotación constante por medio del método "turn" y "act" heredado por la clase Actor. Así mismo se creo una subclase de World llamada RobotWorld donde se agregaron las instancias de las sub clases mencionadas anteriormente utilizando el método `addObject​(Actor object, int x, int y)` heredado y también una imagen de fondo. Los resultados se evidencian en la siguiente imagen.
+
+
+
+
+ 
 
 
