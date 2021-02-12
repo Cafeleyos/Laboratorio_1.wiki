@@ -27,7 +27,7 @@ Como se puede observar, se agregaron 5 métodos a la clase Robot descritos a con
 Adicionalmente, se crearon 2 atributos con ánimos de hacer que el juego sea para dos jugadores en próximas entregas al definir la posición inicial del robot en dos variables int. 
 * private int initialPositionX = 48;
 * private int initialPositionX = 50;
-
+ 
 Se adjuntan evidencias del juego. 
 
 ![image](https://user-images.githubusercontent.com/72894018/107820834-76e9b500-6d49-11eb-9bc0-da965ef04164.png)
